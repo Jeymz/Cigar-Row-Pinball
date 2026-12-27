@@ -14,6 +14,29 @@
 
 You need 64-bit Windows 10 or 11. The first install also downloads Visual Pinball (about 120 MB). It doesn't need administrator rights and leaves other pinball software alone.
 
+## New in version 1.2.0: the cigar box
+
+<table>
+<tr>
+<td width="50%"><img src="media/playfield.webp" alt="The full Cigar Row playfield in version 1.2.0"></td>
+<td width="50%" valign="top">
+<img src="media/cigar-box.webp" alt="The ball flies into the cigar box, then a lit fan blows a lost ball out of the left gutter">
+<ul>
+<li><b>A third flipper</b>, high on the right. It moves with the right button.</li>
+<li><b>The cigar box:</b> shoot across the table into the open box for 5,000 points. It also counts as the Brent Spence, one of the three bridges.</li>
+<li><b>Gene's fans:</b> cross the Roebling to charge the left gutter fan, or the Big Mac for the right one. A lit fan blows a lost ball back into play, once.</li>
+<li><b>Fewer balls straight down the middle</b>, thanks to a small guide beside the Roebling.</li>
+</ul>
+</td>
+</tr>
+</table>
+
+Every block on the table is now part of the story:
+
+| The cigar box | The campsite | The Daleview bar | Mind the tree nuts |
+|:---:|:---:|:---:|:---:|
+| <img src="media/closeup-cigar-box.webp" width="200" alt="An open cigar box with cigars in the lid"> | <img src="media/closeup-campsite.webp" width="200" alt="Left slingshot with a camper, a campfire and the moon"> | <img src="media/closeup-daleview.webp" width="200" alt="Right slingshot with bottles, a beer and a bourbon"> | <img src="media/closeup-tree-nuts.webp" width="200" alt="A hard hat and a sign that warns about falling tree nuts"> |
+
 ## The game
 
 | Hard Hat Season | Game Day: baseball | Game Day: football |
@@ -27,14 +50,7 @@ You need 64-bit Windows 10 or 11. The first install also downloads Visual Pinbal
 
 **Double Barrel Multiball:** cross the Roebling or the Big Mac three times for a second ball and growing jackpots.
 
-<details>
-<summary>See the whole table</summary>
-
-![The full Cigar Row playfield](media/playfield.webp)
-
-</details>
-
-*Recorded from version 1.1.0 with a scripted player and example scores.*
+*Recorded from version 1.2.0 with a scripted player and example scores.*
 
 ## Updates
 
